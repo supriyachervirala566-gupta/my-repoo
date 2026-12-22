@@ -9,4 +9,4 @@ else:
         num //= 10  # Removes the last digit
         count += 1
 
-print(count)  # Output: 5
+print(count)  
